@@ -1,0 +1,150 @@
+*{
+	margin:0;
+	padding:0;
+	font-family:sans-serif;
+}
+
+
+.header{
+
+  display:flex;
+	justify-content:space-around;
+	align-items:center;
+	height:60px;
+	background-color:#fff;
+    gap:20px;
+    
+}
+	
+
+.logo{
+	color:#4dabb8;
+	margin-right:700px;
+}
+.logo i{
+	color:#4dabb8;
+	
+}
+.register{
+	float:left;
+}
+.register p{
+	color:black;
+}
+.reg{
+	float:left;
+	
+}
+.reff p{
+	color:#9ea3a2;
+}
+.reff h1{
+	color:#111114;
+}
+
+.banner{
+    display:flex;
+	background-color:#88b3b2;
+	background-size: cover;
+	background-position: center;
+	width:100%;
+	height:340px;
+    position:relative;
+    
+	justify-content:space-between;
+}
+
+.banner-content h1{
+	text-align:left;
+	margin-top:70px;
+	color:white;
+	font-family:fantasy;
+	font-size:80px;
+	margin-left:30px;
+}
+.banner-content h2{
+	text-align:left;
+	
+	color:white;
+	font-family:fantasy;
+	font-size:80px;
+	margin-left:90px;
+}
+.image{
+	display:flex;
+	justify-content:center;
+	margin-right:190px;
+	margin-top:100px;
+	position:relative;
+}
+.home{
+	background-color:white;
+	width:100%;
+	height:100px;
+	padding:40px;
+}
+
+.hom p span{
+	color:#4dabb8;
+}
+
+.hom p{
+	color:#9ea3a2;
+}
+.hom h1{
+	color:black;
+	margin-top:20px;
+}
+
+.class{
+
+	display:flex;
+	justify-content:space-evenly;
+	margin:30px 40px;
+	
+}
+.dop, .clas,.navbar, .nav, .op, .navv, .navvv, .na{
+	background-color:#fff;
+	width:250px;
+	height:350px;
+	
+	color:white;
+
+	border-radius:10px;
+	align-content:center;
+}
+
+.clas h3,.navbar h3, .nav h3, .navv h3, .navvv h3, .na h3{
+    position:absolute;
+	left:5px;
+	top:0;
+	font-size:10px;
+	width:60px;
+	height:20px;
+	background-color:#4fbcc2;
+	border-radius:10px;
+	text-align:center;
+	padding:2px;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	transition:all 0.3 ease;
+}
+.dop h1, .op h1{
+	color:black;
+	padding:50px;
+}
+.dop h3, .op h3{
+	color:black;
+}
+
+.clas img, .navbar img, .nav img, .navv img, .navvv img, .na img{
+	border-radius:10px;
+	height:300px;
+}
+.clas p, .navbar p, .nav p, .navv p, .navvv p, .na p{
+	color:#9ea3a2;
+}
+.clas h2, .navbar h2, .nav h2, .navv h2, .navvv h2, .na h2{
+	color:black;
+}
